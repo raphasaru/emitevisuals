@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="utf-8"/>
+  <title>Emite Visuals</title>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Bebas+Neue&family=IBM+Plex+Mono:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+  <link href="assets/63370536ba60390722084914_emite_027e02877d60.png" rel="shortcut icon" type="image/x-icon"/>
+  <link href="css/main.css" rel="stylesheet"/>
+</head>
+<body>
+
+<!-- GRAIN -->
+<div class="grain"></div>
+
+<!-- MODAL -->
+<div class="modal-overlay" id="modal">
+  <button class="modal-close" id="modalClose">&times;</button>
+  <div class="modal-content" id="modalContent"></div>
+</div>
+
+<!-- NAV -->
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="#" class="nav-logo">
+      <img src="assets/62f7f1b76154437877137785_logo-_8f356867efb7.jpg" alt="Emite Visuals"/>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#">HOME</a></li>
+      <li><a href="#portfolio">PORTFOLIO</a></li>
+      <li><a href="#servicos">SERVIÇOS</a></li>
+      <li><a href="#pacotes">PACOTES</a></li>
+      <li><a href="#clientes">CLIENTES</a></li>
+      <li><a href="#contato">CONTATO</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#" onclick="closeMenu()">HOME</a>
+  <a href="#portfolio" onclick="closeMenu()">PORTFOLIO</a>
+  <a href="#servicos" onclick="closeMenu()">SERVIÇOS</a>
+  <a href="#pacotes" onclick="closeMenu()">PACOTES</a>
+  <a href="#clientes" onclick="closeMenu()">CLIENTES</a>
+  <a href="#contato" onclick="closeMenu()">CONTATO</a>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <video class="hero-video-bg" autoplay muted loop playsinline>
+    <source src="assets/6345d7c0f1ca4871d519e086_video_52e83463132d.mp4" type="video/mp4"/>
+    <source src="assets/6345d7c0f1ca4871d519e086_video_d8aa474b959a.webm" type="video/webm"/>
+  </video>
+  <div class="hero-grid">
+    <div class="hero-logo-wrap">
+      <img src="assets/logo-hero.png" alt="Emite Logo"/>
+    </div>
+    <div class="hero-profile" id="heroProfile">
+      <img src="assets/62f7f10738a728747dbb45af_profi_56cea46431c1.jpg" alt="Matheus Emite"/>
+    </div>
+  </div>
+  <div class="hero-text-overlay">
+    <h1>VIDEOMAKER</h1>
+    <div class="hero-sub">SÃO PAULO // SP</div>
+  </div>
+  <div class="scroll-indicator">
+    <span>SCROLL</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<!-- PORTFOLIO -->
+<section class="portfolio" id="portfolio">
+  <div class="section-label" data-anim="label">PORTFÓLIO</div>
+  <div class="section-rule"></div>
+
+  <div class="tabs">
+    <button class="tab-btn active" data-tab="videos">VÍDEOS</button>
+    <button class="tab-btn" data-tab="fotos">FOTOS</button>
+  </div>
+
+  <!-- VIDEOS TAB -->
+  <div class="tab-content active" id="tab-videos">
+    <div class="video-grid">
+      <div class="video-thumb" data-vimeo="876166774">
+        <img src="assets/66672a552efc46fd1b86c838_DRACA_c6a1870d7778.png" alt="Video 1"/>
+        <div class="play-btn"><svg viewBox="0 0 384 512"><path d="M73 39c-14.8-9.1-33.4-9.4-48.5-.9S0 62.6 0 80V432c0 17.4 9.4 33.4 24.5 41.9s33.7 8.1 48.5-.9L361 297c14.3-8.7 23-24.2 23-41s-8.7-32.2-23-41L73 39z"/></svg></div>
+      </div>
+      <div class="video-thumb" data-vimeo="956002427">
+        <img src="assets/66671e276c773df025f9b218_Whats_971be99c87b4.png" alt="Video 2"/>
+        <div class="play-btn"><svg viewBox="0 0 384 512"><path d="M73 39c-14.8-9.1-33.4-9.4-48.5-.9S0 62.6 0 80V432c0 17.4 9.4 33.4 24.5 41.9s33.7 8.1 48.5-.9L361 297c14.3-8.7 23-24.2 23-41s-8.7-32.2-23-41L73 39z"/></svg></div>
+      </div>
+      <div class="video-thumb" data-vimeo="956006694">
+        <img src="assets/66671ed9f07dd1d35106fa38_Whats_0df2b91c21df.png" alt="Video 3"/>
+        <div class="play-btn"><svg viewBox="0 0 384 512"><path d="M73 39c-14.8-9.1-33.4-9.4-48.5-.9S0 62.6 0 80V432c0 17.4 9.4 33.4 24.5 41.9s33.7 8.1 48.5-.9L361 297c14.3-8.7 23-24.2 23-41s-8.7-32.2-23-41L73 39z"/></svg></div>
+      </div>
+      <div class="video-thumb" data-vimeo="956011562">
+        <img src="assets/6667204dadf9b2a016c13b38_Sequ__7ac84253ff5a.png" alt="Video 4"/>
+        <div class="play-btn"><svg viewBox="0 0 384 512"><path d="M73 39c-14.8-9.1-33.4-9.4-48.5-.9S0 62.6 0 80V432c0 17.4 9.4 33.4 24.5 41.9s33.7 8.1 48.5-.9L361 297c14.3-8.7 23-24.2 23-41s-8.7-32.2-23-41L73 39z"/></svg></div>
+      </div>
+      <div class="video-thumb" data-vimeo="1057605434">
+        <img src="assets/67bf1e265f3d13ded1ef9c3c_Scree_d34aee3aca20.png" alt="Video 5"/>
+        <div class="play-btn"><svg viewBox="0 0 384 512"><path d="M73 39c-14.8-9.1-33.4-9.4-48.5-.9S0 62.6 0 80V432c0 17.4 9.4 33.4 24.5 41.9s33.7 8.1 48.5-.9L361 297c14.3-8.7 23-24.2 23-41s-8.7-32.2-23-41L73 39z"/></svg></div>
+      </div>
+      <div class="video-thumb" data-vimeo="876166774">
+        <img src="assets/666720fa003cb6a409c279e1_Whats_86f684a3df1b.png" alt="Video 6"/>
+        <div class="play-btn"><svg viewBox="0 0 384 512"><path d="M73 39c-14.8-9.1-33.4-9.4-48.5-.9S0 62.6 0 80V432c0 17.4 9.4 33.4 24.5 41.9s33.7 8.1 48.5-.9L361 297c14.3-8.7 23-24.2 23-41s-8.7-32.2-23-41L73 39z"/></svg></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOTOS TAB -->
+  <div class="tab-content" id="tab-fotos">
+    <div class="photo-grid">
+      <div class="photo-thumb" data-img="assets/67d87496e0728ca880f87d5f_WRK-D_b11bd9bb558d.jpg">
+        <img src="assets/67d87496e0728ca880f87d5f_WRK-D_ff292177292c.jpg" alt="Foto 1"/>
+      </div>
+      <div class="photo-thumb" data-img="assets/649a0e73fee7f87bda48dd01_ALHIT_938a94ead40d.jpg">
+        <img src="assets/649a0e73fee7f87bda48dd01_ALHIT_d7d7f3f43ebb.jpg" alt="Foto 2"/>
+      </div>
+      <div class="photo-thumb" data-img="assets/67d874d9340cc8436e5fdde8_WRK-V_46c8fe7eac99.jpg">
+        <img src="assets/67d874d9340cc8436e5fdde8_WRK-V_cedeefa1aa8f.jpg" alt="Foto 3"/>
+      </div>
+      <div class="photo-thumb" data-img="assets/649a0f431ef8dfd7aacce4f3_Snapi_660d2b21c0ab.jpg">
+        <img src="assets/649a0f431ef8dfd7aacce4f3_Snapi_0399d282f38e.jpg" alt="Foto 4"/>
+      </div>
+      <div class="photo-thumb" data-img="assets/66622ee7d94a38f4029ef0d1_RAFIL_90985b0da0d4.jpg">
+        <img src="assets/66622ee7d94a38f4029ef0d1_RAFIL_c1fa1d90b1d5.jpg" alt="Foto 5"/>
+      </div>
+      <div class="photo-thumb" data-img="assets/66622e63f498ce80215f235b_Snapi_db6463298043.jpg">
+        <img src="assets/66622e63f498ce80215f235b_Snapi_db6463298043.jpg" alt="Foto 6"/>
+      </div>
+      <div class="photo-thumb" data-img="assets/67b3861a07160c36584897d8_ph-18_0c7be0853700.jpg">
+        <img src="assets/67b3861a07160c36584897d8_ph-18_f56a15787430.jpg" alt="Foto 7"/>
+      </div>
+      <div class="photo-thumb" data-img="assets/67b386a0e26e7c74900ec9c9_RBBCO_2bcd3bfd22f5.jpg">
+        <img src="assets/67b386a0e26e7c74900ec9c9_RBBCO_ed238b88cf75.jpg" alt="Foto 8"/>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICOS -->
+<section class="servicos" id="servicos">
+  <img class="servicos-bg" src="assets/631b6e03e33d80349bc98251_bg-se_55c8e0617e6e.jpg" alt=""/>
+  <div class="servicos-inner">
+    <div class="section-label" data-anim="label">SERVIÇOS</div>
+    <div class="section-rule"></div>
+    <div class="services-grid">
+      <div class="service-card">
+        <h3>Conteúdo Mensal para Negócios</h3>
+        <p>Vídeos que posicionam sua marca e geram vendas todos os dias. Criamos conteúdos estratégicos, modernos e feitos para destacar o seu negócio no digital. Roteiro, gravação, edição e identidade visual, tudo pensado para crescer sua autoridade.</p>
+      </div>
+      <div class="service-card">
+        <h3>Vídeo Comercial &amp; Institucional</h3>
+        <p>Anúncios que fazem o cliente parar, clicar e comprar. Produzimos criativos de performance integrados ao tráfego pago, com foco total em resultado. Scripts curtos, gatilhos visuais e narrativa pensada para conversão.</p>
+      </div>
+      <div class="service-card">
+        <h3>Conteúdo para Eventos</h3>
+        <p>Registros cinematográficos que viram conteúdo para meses. Captamos momentos, bastidores, palestras e depoimentos com estética profissional. Memória, impacto e estratégia em um único pacote.</p>
+      </div>
+      <div class="service-card">
+        <h3>Criativos de Alta Conversão (ADS)</h3>
+        <p>Anúncios que fazem o cliente parar, clicar e comprar. Produzimos criativos de performance integrados ao tráfego pago, com foco total em resultado. Mais leads, melhor CPL e campanhas que realmente vendem.</p>
+      </div>
+      <div class="service-card">
+        <h3>Captação e Produção de Cursos</h3>
+        <p>Aulas profissionais que mantêm atenção e aumentam suas vendas. Gravamos e produzimos cursos completos com qualidade de estúdio e ritmo envolvente. Som limpo, luz perfeita, cortes dinâmicos e entrega em módulos organizados.</p>
+      </div>
+      <div class="service-card">
+        <h3>Serviço de Drone</h3>
+        <p>Imagens aéreas que elevam o valor visual da sua marca. Captações em 4K com movimentos cinematográficos e total segurança operacional. Perfeito para mostrar estrutura, localização, escala e experiência do seu negócio.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PACOTES -->
+<section class="pacotes" id="pacotes">
+  <div class="pacotes-header">
+    <h2>PACOTES 2026</h2>
+    <div class="sub">PRODUÇÃO AUDIOVISUAL</div>
+  </div>
+
+  <div class="pricing-grid">
+    <div class="pricing-card">
+      <h3>Essencial</h3>
+      <div class="pricing-price">R$1.390<small>/mês</small></div>
+      <ul class="pricing-features">
+        <li>8 vídeos editados</li>
+        <li>1 diária de gravação</li>
+        <li>1 ajuste por vídeo</li>
+        <li>Arquivos disponíveis por 5 dias no Drive</li>
+      </ul>
+      <a class="cta-whatsapp" href="https://api.whatsapp.com/send?phone=5511973967104&text=Quero%20o%20plano%20Essencial" target="_blank">QUERO ESSE PLANO</a>
+    </div>
+
+    <div class="pricing-card popular">
+      <div class="popular-tag">MAIS POPULAR</div>
+      <h3>Profissional</h3>
+      <div class="pricing-price">R$2.290<small>/mês</small></div>
+      <ul class="pricing-features">
+        <li>16 vídeos editados</li>
+        <li>2 diárias de gravação</li>
+        <li>Prioridade na agenda</li>
+        <li>2 ajustes por vídeo</li>
+        <li>Arquivos disponíveis por 14 dias no Drive</li>
+      </ul>
+      <a class="cta-whatsapp" href="https://api.whatsapp.com/send?phone=5511973967104&text=Quero%20o%20plano%20Profissional" target="_blank">QUERO ESSE PLANO</a>
+    </div>
+
+    <div class="pricing-card advanced">
+      <h3>Avançado</h3>
+      <div class="pricing-price">R$3.490<small>/mês</small></div>
+      <ul class="pricing-features">
+        <li>32 vídeos editados</li>
+        <li>3-4 diárias de gravação</li>
+        <li>Agenda flexível</li>
+        <li>2 ajustes por vídeo</li>
+        <li>Arquivos disponíveis por 30 dias no Drive</li>
+      </ul>
+      <a class="cta-whatsapp" href="https://api.whatsapp.com/send?phone=5511973967104&text=Quero%20o%20plano%20Avan%C3%A7ado" target="_blank">QUERO ESSE PLANO</a>
+    </div>
+  </div>
+
+  <p class="pricing-note">Todos os vídeos com edição com legendas e identidade recorrente.</p>
+
+  <div class="criativos">
+    <div class="criativos-price">
+      <div class="label">Criativos para Anúncios</div>
+      <div class="amount">R$980</div>
+    </div>
+    <div class="criativos-right">
+      <h3>Produção de Criativos para Ads</h3>
+      <div class="criativos-tags">
+        <span>Câmera 4K</span>
+        <span>Lapela</span>
+        <span>Iluminação</span>
+        <span>Edição + Legendas</span>
+      </div>
+      <a class="cta-whatsapp" href="https://api.whatsapp.com/send?phone=5511973967104&text=Quero%20o%20pacote%20de%20Criativos%20para%20An%C3%BAncios" target="_blank">QUERO ESSE PACOTE</a>
+    </div>
+  </div>
+</section>
+
+<!-- CLIENTES -->
+<section class="clientes" id="clientes">
+  <div class="clientes-inner">
+    <div class="section-label" data-anim="label">CLIENTES</div>
+    <div class="section-rule"></div>
+  </div>
+  <div class="marquee-wrap">
+    <div class="marquee-track">
+      <img src="assets/631d1d80fddd92eb353e10e0_pro-s_ec9fa72fd3f2.png" alt="Cliente"/>
+      <img src="assets/67d875330f5ec6404bcc66f4_velos_18cd626b6c93.png" alt="Cliente"/>
+      <img src="assets/67d87570930020da58c9a9b7_20240_d11bcecaa6c1.webp" alt="Cliente"/>
+      <img src="assets/631d1d8092adedb6b22fd644_conce_b593338c9f49.png" alt="Cliente"/>
+      <img src="assets/62f7f109d95bf71c4852e5de_geo-s_6d4d5deb43f0.png" alt="Cliente"/>
+      <img src="assets/62f7f10718d02f440860e202_abima_452e7c14ecf7.png" alt="Cliente"/>
+      <img src="assets/62f7f1095d479b4b1b296608_glows_e0d4035e22f7.png" alt="Cliente"/>
+      <!-- duplicate for seamless loop -->
+      <img src="assets/631d1d80fddd92eb353e10e0_pro-s_ec9fa72fd3f2.png" alt="Cliente"/>
+      <img src="assets/67d875330f5ec6404bcc66f4_velos_18cd626b6c93.png" alt="Cliente"/>
+      <img src="assets/67d87570930020da58c9a9b7_20240_d11bcecaa6c1.webp" alt="Cliente"/>
+      <img src="assets/631d1d8092adedb6b22fd644_conce_b593338c9f49.png" alt="Cliente"/>
+      <img src="assets/62f7f109d95bf71c4852e5de_geo-s_6d4d5deb43f0.png" alt="Cliente"/>
+      <img src="assets/62f7f10718d02f440860e202_abima_452e7c14ecf7.png" alt="Cliente"/>
+      <img src="assets/62f7f1095d479b4b1b296608_glows_e0d4035e22f7.png" alt="Cliente"/>
+    </div>
+    <div class="marquee-track reverse">
+      <img src="assets/62f7f1095d479b4b1b296608_glows_e0d4035e22f7.png" alt="Cliente"/>
+      <img src="assets/62f7f109d95bf71c4852e5de_geo-s_6d4d5deb43f0.png" alt="Cliente"/>
+      <img src="assets/631d1d8092adedb6b22fd644_conce_b593338c9f49.png" alt="Cliente"/>
+      <img src="assets/67d87570930020da58c9a9b7_20240_d11bcecaa6c1.webp" alt="Cliente"/>
+      <img src="assets/67d875330f5ec6404bcc66f4_velos_18cd626b6c93.png" alt="Cliente"/>
+      <img src="assets/631d1d80fddd92eb353e10e0_pro-s_ec9fa72fd3f2.png" alt="Cliente"/>
+      <img src="assets/62f7f10718d02f440860e202_abima_452e7c14ecf7.png" alt="Cliente"/>
+      <!-- duplicate -->
+      <img src="assets/62f7f1095d479b4b1b296608_glows_e0d4035e22f7.png" alt="Cliente"/>
+      <img src="assets/62f7f109d95bf71c4852e5de_geo-s_6d4d5deb43f0.png" alt="Cliente"/>
+      <img src="assets/631d1d8092adedb6b22fd644_conce_b593338c9f49.png" alt="Cliente"/>
+      <img src="assets/67d87570930020da58c9a9b7_20240_d11bcecaa6c1.webp" alt="Cliente"/>
+      <img src="assets/67d875330f5ec6404bcc66f4_velos_18cd626b6c93.png" alt="Cliente"/>
+      <img src="assets/631d1d80fddd92eb353e10e0_pro-s_ec9fa72fd3f2.png" alt="Cliente"/>
+      <img src="assets/62f7f10718d02f440860e202_abima_452e7c14ecf7.png" alt="Cliente"/>
+    </div>
+  </div>
+</section>
+
+<!-- VIDEO INTERLUDE -->
+<section class="interlude">
+  <video autoplay muted loop playsinline>
+    <source src="assets/6345d7c0f1ca4871d519e086_video_52e83463132d.mp4" type="video/mp4"/>
+    <source src="assets/6345d7c0f1ca4871d519e086_video_d8aa474b959a.webm" type="video/webm"/>
+  </video>
+  <div class="interlude-overlay"></div>
+  <div class="interlude-text" id="interludeText">EMITE</div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer" id="contato">
+  <a class="footer-cta" href="https://api.whatsapp.com/send?phone=5511973967104&text=Ol%C3%A1%20Emit%C3%AA%2C%20quero%20solicitar%20um%20or%C3%A7amento!" target="_blank">
+    <svg viewBox="-83.77 -140.29 726.03 841.75" xmlns="http://www.w3.org/2000/svg"><path d="M407.185 336.283c-6.948-3.478-41.108-20.284-47.477-22.606-6.368-2.318-11-3.476-15.632 3.478-4.632 6.954-17.948 22.606-22.001 27.244-4.052 4.636-8.106 5.218-15.054 1.738-6.948-3.477-29.336-10.813-55.874-34.486-20.655-18.424-34.6-41.176-38.652-48.132-4.054-6.956-.434-10.716 3.045-14.18 3.127-3.114 6.95-8.116 10.423-12.174 3.474-4.056 4.632-6.956 6.948-11.59 2.316-4.639 1.158-8.695-.58-12.172-1.736-3.478-15.632-37.679-21.422-51.592-5.64-13.547-11.368-11.712-15.633-11.927-4.048-.201-8.685-.244-13.316-.244-4.632 0-12.16 1.739-18.53 8.693-6.367 6.956-24.317 23.767-24.317 57.964 0 34.202 24.896 67.239 28.371 71.876 3.475 4.639 48.993 74.818 118.695 104.914 16.576 7.16 29.518 11.434 39.609 14.636 16.644 5.289 31.79 4.542 43.763 2.753 13.349-1.993 41.108-16.807 46.898-33.036 5.79-16.233 5.79-30.144 4.052-33.041-1.736-2.899-6.368-4.638-13.316-8.116m-126.776 173.1h-.093c-41.473-.016-82.15-11.159-117.636-32.216l-8.44-5.01-87.475 22.947 23.348-85.288-5.494-8.745c-23.136-36.798-35.356-79.328-35.338-123 .051-127.431 103.734-231.106 231.22-231.106 61.734.022 119.763 24.094 163.402 67.782 43.636 43.685 67.653 101.754 67.629 163.51-.052 127.442-103.733 231.126-231.123 231.126M477.113 81.55C424.613 28.989 354.795.03 280.407 0 127.136 0 2.392 124.736 2.33 278.053c-.02 49.011 12.784 96.847 37.118 139.019L0 561.167l147.41-38.668c40.617 22.153 86.346 33.83 132.886 33.845h.115c153.254 0 278.009-124.748 278.072-278.068.028-74.301-28.87-144.165-81.37-196.725"/></svg>
+    SOLICITAR ORÇAMENTO
+  </a>
+  <div class="footer-info">
+    <p>Matheus Emite - Videomaker / São Paulo - SP</p>
+    <p><a href="https://www.instagram.com/emite.mp4/" target="_blank">@emite.mp4</a></p>
+  </div>
+  <div class="footer-copy">EmiteVisuals &mdash; 2026 &mdash; Todos os direitos reservados</div>
+</footer>
+
+<!-- GSAP -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
