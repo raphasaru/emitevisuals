@@ -61,7 +61,7 @@
 
     </div>
     <div class="hero-profile" id="heroProfile">
-      <img src="assets/62f7f10738a728747dbb45af_profi_56cea46431c1.jpg" alt="Matheus Emite"/>
+      <img src="assets/matheus-perfil.jpeg" alt="Matheus Emite"/>
     </div>
   </div>
   <div class="scroll-indicator">
@@ -72,47 +72,73 @@
 
 <!-- PORTFOLIO -->
 <section class="portfolio" id="portfolio">
-  <div class="section-label" data-anim="label">PORTFÓLIO</div>
-  <div class="section-rule"></div>
+  <div class="portfolio-inner">
+    <h2 class="pf-title" data-anim="pf-title">portfólio<span class="section-cursor" aria-hidden="true">_</span></h2>
 
-  <div class="tabs">
-    <button class="tab-btn active" data-tab="videos">VÍDEOS</button>
-    <button class="tab-btn" data-tab="fotos">FOTOS</button>
-  </div>
+    <div class="pf-tabs">
+      <button class="pf-tab active" data-tab="videos">vídeos</button>
+      <button class="pf-tab" data-tab="fotos">fotos</button>
+    </div>
 
-  <!-- VIDEOS TAB -->
-  <div class="tab-content active" id="tab-videos">
-    <div class="video-grid">
-      <div class="video-thumb" data-vimeo="876166774">
-        <img src="assets/66672a552efc46fd1b86c838_DRACA_c6a1870d7778.png" alt="Video 1"/>
-        <div class="play-btn"><svg viewBox="0 0 384 512"><path d="M73 39c-14.8-9.1-33.4-9.4-48.5-.9S0 62.6 0 80V432c0 17.4 9.4 33.4 24.5 41.9s33.7 8.1 48.5-.9L361 297c14.3-8.7 23-24.2 23-41s-8.7-32.2-23-41L73 39z"/></svg></div>
+    <!-- VIDEOS TAB -->
+    <div class="pf-tab-content active" id="tab-videos">
+      <div class="pf-grid">
+        <button class="pf-project" data-vimeo="876166774" aria-label="Assistir: Videoclipe">
+          <div class="pf-project-clip">
+            <img src="assets/66672a552efc46fd1b86c838_DRACA_c6a1870d7778.png" alt=""/>
+          </div>
+          <p class="pf-project-name">videoclipe_</p>
+          <div class="pf-format-wrap"><span class="pf-format" data-text="16:9">16:9</span></div>
+        </button>
+        <button class="pf-project" data-vimeo="956002427" aria-label="Assistir: Vídeo Social">
+          <div class="pf-project-clip">
+            <img src="assets/66671e276c773df025f9b218_Whats_971be99c87b4.png" alt=""/>
+          </div>
+          <p class="pf-project-name">vídeo social_</p>
+          <div class="pf-format-wrap"><span class="pf-format" data-text="16:9">16:9</span></div>
+        </button>
+        <button class="pf-project" data-vimeo="956006694" aria-label="Assistir: Comercial">
+          <div class="pf-project-clip">
+            <img src="assets/66671ed9f07dd1d35106fa38_Whats_0df2b91c21df.png" alt=""/>
+          </div>
+          <p class="pf-project-name">comercial_</p>
+          <div class="pf-format-wrap"><span class="pf-format" data-text="16:9">16:9</span></div>
+        </button>
+        <button class="pf-project" data-vimeo="956011562" aria-label="Assistir: Institucional">
+          <div class="pf-project-clip">
+            <img src="assets/6667204dadf9b2a016c13b38_Sequ__7ac84253ff5a.png" alt=""/>
+          </div>
+          <p class="pf-project-name">institucional_</p>
+          <div class="pf-format-wrap"><span class="pf-format" data-text="16:9">16:9</span></div>
+        </button>
+        <button class="pf-project" data-vimeo="1057605434" aria-label="Assistir: Gravação">
+          <div class="pf-project-clip">
+            <img src="assets/67bf1e265f3d13ded1ef9c3c_Scree_d34aee3aca20.png" alt=""/>
+          </div>
+          <p class="pf-project-name">gravação_</p>
+          <div class="pf-format-wrap"><span class="pf-format" data-text="16:9">16:9</span></div>
+        </button>
+        <button class="pf-project" data-vimeo="876166774" aria-label="Assistir: Conteúdo">
+          <div class="pf-project-clip">
+            <img src="assets/666720fa003cb6a409c279e1_Whats_86f684a3df1b.png" alt=""/>
+          </div>
+          <p class="pf-project-name">conteúdo_</p>
+          <div class="pf-format-wrap"><span class="pf-format" data-text="16:9">16:9</span></div>
+        </button>
       </div>
-      <div class="video-thumb" data-vimeo="956002427">
-        <img src="assets/66671e276c773df025f9b218_Whats_971be99c87b4.png" alt="Video 2"/>
-        <div class="play-btn"><svg viewBox="0 0 384 512"><path d="M73 39c-14.8-9.1-33.4-9.4-48.5-.9S0 62.6 0 80V432c0 17.4 9.4 33.4 24.5 41.9s33.7 8.1 48.5-.9L361 297c14.3-8.7 23-24.2 23-41s-8.7-32.2-23-41L73 39z"/></svg></div>
-      </div>
-      <div class="video-thumb" data-vimeo="956006694">
-        <img src="assets/66671ed9f07dd1d35106fa38_Whats_0df2b91c21df.png" alt="Video 3"/>
-        <div class="play-btn"><svg viewBox="0 0 384 512"><path d="M73 39c-14.8-9.1-33.4-9.4-48.5-.9S0 62.6 0 80V432c0 17.4 9.4 33.4 24.5 41.9s33.7 8.1 48.5-.9L361 297c14.3-8.7 23-24.2 23-41s-8.7-32.2-23-41L73 39z"/></svg></div>
-      </div>
-      <div class="video-thumb" data-vimeo="956011562">
-        <img src="assets/6667204dadf9b2a016c13b38_Sequ__7ac84253ff5a.png" alt="Video 4"/>
-        <div class="play-btn"><svg viewBox="0 0 384 512"><path d="M73 39c-14.8-9.1-33.4-9.4-48.5-.9S0 62.6 0 80V432c0 17.4 9.4 33.4 24.5 41.9s33.7 8.1 48.5-.9L361 297c14.3-8.7 23-24.2 23-41s-8.7-32.2-23-41L73 39z"/></svg></div>
-      </div>
-      <div class="video-thumb" data-vimeo="1057605434">
-        <img src="assets/67bf1e265f3d13ded1ef9c3c_Scree_d34aee3aca20.png" alt="Video 5"/>
-        <div class="play-btn"><svg viewBox="0 0 384 512"><path d="M73 39c-14.8-9.1-33.4-9.4-48.5-.9S0 62.6 0 80V432c0 17.4 9.4 33.4 24.5 41.9s33.7 8.1 48.5-.9L361 297c14.3-8.7 23-24.2 23-41s-8.7-32.2-23-41L73 39z"/></svg></div>
-      </div>
-      <div class="video-thumb" data-vimeo="876166774">
-        <img src="assets/666720fa003cb6a409c279e1_Whats_86f684a3df1b.png" alt="Video 6"/>
-        <div class="play-btn"><svg viewBox="0 0 384 512"><path d="M73 39c-14.8-9.1-33.4-9.4-48.5-.9S0 62.6 0 80V432c0 17.4 9.4 33.4 24.5 41.9s33.7 8.1 48.5-.9L361 297c14.3-8.7 23-24.2 23-41s-8.7-32.2-23-41L73 39z"/></svg></div>
+      <div class="carousel-nav" id="nav-videos">
+        <button class="carousel-arrow" data-dir="-1" aria-label="Anterior"><svg viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/></svg></button>
+        <div class="carousel-dots">
+          <span class="dot active"></span><span class="dot"></span><span class="dot"></span>
+          <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+        </div>
+        <button class="carousel-arrow" data-dir="1" aria-label="Próximo"><svg viewBox="0 0 24 24"><path d="M9 18l6-6-6-6"/></svg></button>
       </div>
     </div>
-  </div>
 
-  <!-- FOTOS TAB -->
-  <div class="tab-content" id="tab-fotos">
-    <div class="photo-grid">
+    <!-- FOTOS TAB -->
+    <div class="pf-tab-content" id="tab-fotos">
+      <div class="photo-grid">
       <div class="photo-thumb" data-img="assets/67d87496e0728ca880f87d5f_WRK-D_b11bd9bb558d.jpg">
         <img src="assets/67d87496e0728ca880f87d5f_WRK-D_ff292177292c.jpg" alt="Foto 1"/>
       </div>
@@ -136,6 +162,16 @@
       </div>
       <div class="photo-thumb" data-img="assets/67b386a0e26e7c74900ec9c9_RBBCO_2bcd3bfd22f5.jpg">
         <img src="assets/67b386a0e26e7c74900ec9c9_RBBCO_ed238b88cf75.jpg" alt="Foto 8"/>
+      </div>
+      </div>
+      <div class="carousel-nav" id="nav-fotos">
+        <button class="carousel-arrow" data-dir="-1" aria-label="Anterior"><svg viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/></svg></button>
+        <div class="carousel-dots">
+          <span class="dot active"></span><span class="dot"></span><span class="dot"></span>
+          <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+          <span class="dot"></span><span class="dot"></span>
+        </div>
+        <button class="carousel-arrow" data-dir="1" aria-label="Próximo"><svg viewBox="0 0 24 24"><path d="M9 18l6-6-6-6"/></svg></button>
       </div>
     </div>
   </div>
@@ -250,41 +286,14 @@
     <div class="section-label" data-anim="label">CLIENTES</div>
     <div class="section-rule"></div>
   </div>
-  <div class="marquee-wrap">
-    <div class="marquee-track">
-      <img src="assets/631d1d80fddd92eb353e10e0_pro-s_ec9fa72fd3f2.png" alt="Cliente"/>
-      <img src="assets/67d875330f5ec6404bcc66f4_velos_18cd626b6c93.png" alt="Cliente"/>
-      <img src="assets/67d87570930020da58c9a9b7_20240_d11bcecaa6c1.webp" alt="Cliente"/>
-      <img src="assets/631d1d8092adedb6b22fd644_conce_b593338c9f49.png" alt="Cliente"/>
-      <img src="assets/62f7f109d95bf71c4852e5de_geo-s_6d4d5deb43f0.png" alt="Cliente"/>
-      <img src="assets/62f7f10718d02f440860e202_abima_452e7c14ecf7.png" alt="Cliente"/>
-      <img src="assets/62f7f1095d479b4b1b296608_glows_e0d4035e22f7.png" alt="Cliente"/>
-      <!-- duplicate for seamless loop -->
-      <img src="assets/631d1d80fddd92eb353e10e0_pro-s_ec9fa72fd3f2.png" alt="Cliente"/>
-      <img src="assets/67d875330f5ec6404bcc66f4_velos_18cd626b6c93.png" alt="Cliente"/>
-      <img src="assets/67d87570930020da58c9a9b7_20240_d11bcecaa6c1.webp" alt="Cliente"/>
-      <img src="assets/631d1d8092adedb6b22fd644_conce_b593338c9f49.png" alt="Cliente"/>
-      <img src="assets/62f7f109d95bf71c4852e5de_geo-s_6d4d5deb43f0.png" alt="Cliente"/>
-      <img src="assets/62f7f10718d02f440860e202_abima_452e7c14ecf7.png" alt="Cliente"/>
-      <img src="assets/62f7f1095d479b4b1b296608_glows_e0d4035e22f7.png" alt="Cliente"/>
-    </div>
-    <div class="marquee-track reverse">
-      <img src="assets/62f7f1095d479b4b1b296608_glows_e0d4035e22f7.png" alt="Cliente"/>
-      <img src="assets/62f7f109d95bf71c4852e5de_geo-s_6d4d5deb43f0.png" alt="Cliente"/>
-      <img src="assets/631d1d8092adedb6b22fd644_conce_b593338c9f49.png" alt="Cliente"/>
-      <img src="assets/67d87570930020da58c9a9b7_20240_d11bcecaa6c1.webp" alt="Cliente"/>
-      <img src="assets/67d875330f5ec6404bcc66f4_velos_18cd626b6c93.png" alt="Cliente"/>
-      <img src="assets/631d1d80fddd92eb353e10e0_pro-s_ec9fa72fd3f2.png" alt="Cliente"/>
-      <img src="assets/62f7f10718d02f440860e202_abima_452e7c14ecf7.png" alt="Cliente"/>
-      <!-- duplicate -->
-      <img src="assets/62f7f1095d479b4b1b296608_glows_e0d4035e22f7.png" alt="Cliente"/>
-      <img src="assets/62f7f109d95bf71c4852e5de_geo-s_6d4d5deb43f0.png" alt="Cliente"/>
-      <img src="assets/631d1d8092adedb6b22fd644_conce_b593338c9f49.png" alt="Cliente"/>
-      <img src="assets/67d87570930020da58c9a9b7_20240_d11bcecaa6c1.webp" alt="Cliente"/>
-      <img src="assets/67d875330f5ec6404bcc66f4_velos_18cd626b6c93.png" alt="Cliente"/>
-      <img src="assets/631d1d80fddd92eb353e10e0_pro-s_ec9fa72fd3f2.png" alt="Cliente"/>
-      <img src="assets/62f7f10718d02f440860e202_abima_452e7c14ecf7.png" alt="Cliente"/>
-    </div>
+  <div class="clientes-logos">
+    <img src="assets/631d1d80fddd92eb353e10e0_pro-s_ec9fa72fd3f2.png" alt="Cliente"/>
+    <img src="assets/67d875330f5ec6404bcc66f4_velos_18cd626b6c93.png" alt="Cliente"/>
+    <img src="assets/67d87570930020da58c9a9b7_20240_d11bcecaa6c1.webp" alt="Cliente"/>
+    <img src="assets/631d1d8092adedb6b22fd644_conce_b593338c9f49.png" alt="Cliente"/>
+    <img src="assets/62f7f109d95bf71c4852e5de_geo-s_6d4d5deb43f0.png" alt="Cliente"/>
+    <img src="assets/62f7f10718d02f440860e202_abima_452e7c14ecf7.png" alt="Cliente"/>
+    <img src="assets/62f7f1095d479b4b1b296608_glows_e0d4035e22f7.png" alt="Cliente"/>
   </div>
 </section>
 
@@ -295,7 +304,6 @@
     <source src="assets/6345d7c0f1ca4871d519e086_video_d8aa474b959a.webm" type="video/webm"/>
   </video>
   <div class="interlude-overlay"></div>
-  <div class="interlude-text" id="interludeText">EMITE</div>
 </section>
 
 <!-- FOOTER -->
